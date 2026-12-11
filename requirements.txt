@@ -1,0 +1,6 @@
+Flask==2.2.2
+picamera==1.13
+RPi.GPIO==0.7.1
+Adafruit-MCP3008==1.0.2
+adafruit-circuitpython-htu21d==0.11.10
+Adafruit-Blinka==8.7.0
